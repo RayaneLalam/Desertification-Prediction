@@ -1,1 +1,8 @@
 /data
+/time-based-models/FFNN
+/time-based-models/LSTM
+/time-based-models/XGBoost
+/time-based-models/XGBoost_final
+
+*.png
+*.pdf
