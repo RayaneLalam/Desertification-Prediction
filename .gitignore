@@ -1,4 +1,3 @@
-/data
 /time-based-models/FFNN
 /time-based-models/LSTM
 /time-based-models/XGBoost
@@ -6,3 +5,7 @@
 
 *.png
 *.pdf
+
+
+/data/GEE_Exports_Algeria
+/data/parquet_time_series
