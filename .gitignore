@@ -7,5 +7,5 @@
 *.pdf
 
 
-/data/GEE_Exports_Algeria
-/data/parquet_time_series
+/data/GEE_Exports_Algeria/*
+/data/parquet_time_series/*
