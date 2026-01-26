@@ -27,9 +27,12 @@ The files will be organized in three folders:
 - `GEE_Exports_Algeria_NDVI`
 - `GEE_Exports_Algeria_LST`
 
-**Alternative:** If you prefer not to run the Google Earth Engine script, you can download the pre-exported `.tif` files from this link:
+**Alternative:** If you prefer not to run the Google Earth Engine script, you can download the pre-exported `.tif` files from these links:
 
-> 🔗 **[PLACEHOLDER: Link to .tif files]**
+> 🔗 **[text](https://drive.google.com/drive/folders/1vkoD3KOTUTUmP8Rav8LakU3p4eau0ONO)**
+> 🔗 **[text](https://drive.google.com/drive/folders/11NNhh1jHiAN0059e6xtAoHGWMdONkDnF)**
+> 🔗 **[text](https://drive.google.com/drive/folders/1L0ExMio18YmhlV8Cr5JXS5jyafJqis9q)**
+
 
 ### 3. Download and Place the Exported Data
 
