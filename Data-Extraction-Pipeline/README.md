@@ -29,9 +29,9 @@ The files will be organized in three folders:
 
 **Alternative:** If you prefer not to run the Google Earth Engine script, you can download the pre-exported `.tif` files from these links:
 
-> 🔗 **[text](https://drive.google.com/drive/folders/1vkoD3KOTUTUmP8Rav8LakU3p4eau0ONO)**
-> 🔗 **[text](https://drive.google.com/drive/folders/11NNhh1jHiAN0059e6xtAoHGWMdONkDnF)**
-> 🔗 **[text](https://drive.google.com/drive/folders/1L0ExMio18YmhlV8Cr5JXS5jyafJqis9q)**
+> 🔗 **[NDVI](https://drive.google.com/drive/folders/1vkoD3KOTUTUmP8Rav8LakU3p4eau0ONO)**
+> 🔗 **[LST](https://drive.google.com/drive/folders/11NNhh1jHiAN0059e6xtAoHGWMdONkDnF)**
+> 🔗 **[Rainfall](https://drive.google.com/drive/folders/1L0ExMio18YmhlV8Cr5JXS5jyafJqis9q)**
 
 
 ### 3. Download and Place the Exported Data
