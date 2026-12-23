@@ -1,11 +1,28 @@
-/time-based-models/FFNN
-/time-based-models/LSTM
-/time-based-models/XGBoost
-/time-based-models/XGBoost_final
-
-*.png
-*.pdf
-
-
+# ── Dataset (download separately, see data/README.md) ───────────────────────
 /data/GEE_Exports_Algeria/*
 /data/parquet_time_series/*
+
+# ── Large artifacts written by the notebooks ────────────────────────────────
+DataAnalysis/
+Stationary-Baseline/
+XGBoost/
+LSTM/
+ConvLSTM/
+ConvLSTM_patch*/
+*.npy
+*.npz
+*.pkl
+*.pth
+*.parquet
+
+# ── Figures: ignored everywhere except the paper and its figures ────────────
+*.png
+*.pdf
+!/paper/*.pdf
+!/paper/figures/
+!/paper/figures/*.png
+!/paper/figures/*.pdf
+
+# ── Python / Jupyter caches ─────────────────────────────────────────────────
+__pycache__/
+.ipynb_checkpoints/
