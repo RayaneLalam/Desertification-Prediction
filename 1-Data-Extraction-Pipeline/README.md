@@ -61,7 +61,9 @@ Run the following Jupyter notebooks in order:
 
 **Alternative:** If you want to skip the data processing steps, you can download the final merged `.parquet` dataset directly:
 
-> 🔗 **[PLACEHOLDER: Link to final .parquet file]**
+> 🔗 **[Pre-processed dataset (Google Drive)](https://drive.google.com/file/d/1MQfbxFSKBeqWUBwp1FDfZWzbzG59jRJL/view?usp=sharing)**
+
+Place it at `data/parquet_time_series/merged/variables_merged_separate_columns.parquet`.
 
 ## Questions or Issues?
 
